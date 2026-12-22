@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cheiro por mensagem: o jogo</title>
+<meta name="description" content="Mande a ordem por mensagem, alguém abre o pote certo e o nariz adivinha. Grátis, no navegador.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0c10;--card:#16161e;--line:#272730;--txt:#e9e9ee;--mut:#a3a3af;--amb:#FACC15;--fill:#FACC15;--sky:#38bdf8;--pro:#cbd5e1;--ok:#4ade80;--bad:#f87171}
+body.light{--bg:#f6f7f9;--card:#fff;--line:#d9dce5;--txt:#1a1a22;--mut:#5b5b68;--amb:#854d0e;--sky:#0369a1;--pro:#b45309;--ok:#15803d;--bad:#b91c1c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:400 16px/1.55 Inter,system-ui,sans-serif}
+.w{max-width:760px;margin:0 auto;padding:0 18px}
+.topo{border-bottom:1px solid var(--line)}
+.topo .w{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding-top:12px;padding-bottom:12px;font:600 .88rem Sora,sans-serif}
+.topo a{text-decoration:none;color:var(--txt)}.topo .in{color:var(--sky)}.topo .pro{color:var(--pro)}
+.topo .fim{margin-left:auto;display:flex;gap:6px;align-items:center}
+.topo .fim a,.topo .fim button{min-height:36px;min-width:36px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:8px;background:none;color:var(--mut);font:600 .8rem Sora,sans-serif;cursor:pointer;padding:0 8px}
+.topo .fim a.on{color:#1a1206;background:var(--fill);border-color:var(--fill)}
+h1,h2,h3{font-family:Sora,sans-serif;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(1.7rem,6vw,2.5rem);margin:28px 0 10px}h2{font-size:1.3rem;margin:0 0 8px}h3{font-size:1.02rem;margin:22px 0 6px}
+.mut{color:var(--mut)}p{margin:0 0 12px}
+.abas{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.abas button,.op{min-height:46px;border:1px solid var(--line);background:var(--card);color:var(--txt);border-radius:10px;padding:9px 14px;font:600 .95rem Sora,sans-serif;cursor:pointer;overflow-wrap:anywhere}
+.abas button[aria-pressed=true],.op[aria-pressed=true]{border-color:var(--fill);box-shadow:inset 0 0 0 1px var(--fill)}
+.cx{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 18px}
+.btn{min-height:48px;border:0;border-radius:10px;background:var(--fill);color:#1a1206;font:800 1rem Sora,sans-serif;padding:10px 20px;cursor:pointer}
+.btn.g{background:none;color:var(--txt);border:1px solid var(--line);font-weight:600}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.linha{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.potes{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px}
+.potes label{font:600 .82rem Sora,sans-serif;color:var(--mut);display:block}
+.potes input{width:100%;margin-top:4px;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--txt);font:500 1rem Inter,sans-serif;padding:8px 10px}
+.msg{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;overflow-wrap:anywhere;font-size:.94rem;user-select:all}
+.grande{font:800 clamp(1.5rem,6vw,2.1rem)/1.2 Sora,sans-serif;color:var(--amb);overflow-wrap:anywhere;margin:6px 0 12px}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}
+.barras{display:flex;align-items:flex-end;gap:8px;height:150px;border-bottom:1px solid var(--line);margin:12px 0}
+.barras span{flex:1;background:var(--sky);border-radius:5px 5px 0 0;transition:height .5s}
+.sem{display:grid;grid-template-columns:minmax(80px,120px) 1fr auto;gap:10px;align-items:center;margin:6px 0;font-size:.94rem}
+.sem i{display:block;height:10px;border-radius:9px;background:var(--line);overflow:hidden}.sem i b{display:block;height:100%;background:var(--mut)}
+.sem.um{font-weight:600}.sem.um i b{background:var(--fill)}
+code{font:700 1.05rem "JetBrains Mono",monospace;overflow-wrap:anywhere}
+.colar{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
+.cap{flex:1 1 96px;text-align:center;border:1px dashed var(--line);border-radius:999px;padding:11px 8px;color:var(--mut);font-size:.9rem}
+.cap.on{border:2px solid var(--fill);color:var(--txt);font-weight:600}
+.foot{border-top:1px solid var(--line);margin-top:30px;padding:20px 0 40px;font-size:.93rem;color:var(--mut)}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="topo"><div class="w">
+  <a id="guia" href="../guia/">← <span data-t="voltar"></span></a>
+  <a class="in" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><span aria-hidden="true">-</span><a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  <span class="fim" id="linguas"><a href="?lang=pt" data-l="pt">PT</a><a href="?lang=en" data-l="en">EN</a><a href="?lang=es" data-l="es">ES</a><button id="tema" type="button">◐</button></span>
+</div></div>
+<main class="w">
+<h1 data-t="h1"></h1>
+<p class="mut" data-t="intro"></p>
+<p id="ruim" class="bad" role="alert" hidden data-t="linkRuim"></p>
+
+<section id="chegou" class="cx" hidden>
+  <h2 data-t="chegouT"></h2><p data-t="chegouD"></p>
+  <div id="chegouCorpo" aria-live="polite"></div>
+</section>
+
+<div id="tudo">
+<div class="abas"><button type="button" data-aba="mandar" data-t="aba1"></button><button type="button" data-aba="placar" data-t="aba2"></button><button type="button" data-aba="dentro" data-t="aba3"></button></div>
+
+<section id="potes" class="cx">
+  <h2 data-t="potesT"></h2><p class="mut" data-t="potesD"></p>
+  <div class="potes" id="nomes"></div>
+  <p id="erroNomes" class="bad" role="alert" hidden data-t="erroNomes" style="margin-top:12px"></p>
+  <p style="margin:12px 0 0" data-t="cuidado"></p>
+</section>
+
+<section id="a-mandar" class="cx">
+  <h2 data-t="mandarT"></h2><p class="mut" data-t="mandarD"></p>
+  <div class="linha" id="escolhas"></div>
+  <div id="mensagem" hidden>
+    <p class="msg" id="msgTxt"></p>
+    <div class="linha"><button class="btn" id="copiar" type="button" data-t="copiar"></button><button class="btn g" id="share" type="button" data-t="compartilhar" hidden></button></div>
+    <p id="avisoCopia" role="status"></p>
+  </div>
+</section>
+
+<section id="a-placar" class="cx" hidden>
+  <h2 data-t="placarT"></h2><p class="mut" data-t="placarD"></p>
+  <div id="rodada" aria-live="polite"></div>
+</section>
+
+<section id="a-dentro" class="cx" hidden>
+  <h2 data-t="dentroT"></h2><p class="mut" data-t="dentroD"></p>
+  <div class="linha" id="simCheiros"></div>
+  <h3 data-t="ar"></h3><div class="linha" id="simAr"></div>
+  <button class="btn" id="cheirar" type="button" data-t="cheirar"></button>
+  <div id="sim" hidden aria-live="polite">
+    <h3 data-t="p1"></h3><p class="mut" data-t="p1d"></p><div class="barras" id="barras" role="img"></div>
+    <h3 data-t="p2"></h3><p class="mut" data-t="p2d"></p><div id="sem"></div>
+    <h3 data-t="p3"></h3><p><code id="ordem"></code></p><p class="mut" id="bytes"></p>
+    <h3 data-t="p4"></h3><div class="colar" id="colar"></div><p id="solta" style="font-weight:600"></p><p id="juizo"></p>
+  </div>
+</section>
+</div>
+<div class="foot" data-t="rodape"></div>
+</main>
+<script src="textos.js"></script>
+<script src="cheiro.js"></script>
+<script>
+(function(){
+'use strict';
+var URL_PUBLICA='https://inematds.github.io/cheiro-por-mensagem/jogo/';
+var $=function(i){return document.getElementById(i)};
+var lang=(new URLSearchParams(location.search).get('lang')||'pt').toLowerCase();
+if(!TEXTOS[lang])lang='pt';
+var T=TEXTOS[lang];
+function t(k,v){return T[k].replace(/\{(\w+)\}/g,function(m,x){return v&&x in v?v[x]:m})}
+function guarda(k,v){try{localStorage.setItem('cheiro-por-mensagem-'+k,v)}catch(e){}}
+function le(k){try{return localStorage.getItem('cheiro-por-mensagem-'+k)}catch(e){return null}}
+function el(tag,txt,cls){var e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e}
+function botao(txt,cls,f){var b=el('button',txt,cls);b.type='button';b.onclick=f;return b}
+function some(alvo){[].slice.call(arguments,1).forEach(function(x){alvo.appendChild(x)});return alvo}
+
+document.documentElement.lang=lang==='pt'?'pt-BR':lang;document.title=T.titulo;
+document.querySelectorAll('[data-t]').forEach(function(e){e.textContent=T[e.getAttribute('data-t')]});
+$('guia').href='../guia/'+(lang==='pt'?'':lang+'/');
+document.querySelectorAll('[data-l]').forEach(function(a){
+  var l=a.getAttribute('data-l');if(l===lang){a.className='on';a.setAttribute('aria-current','true')}
+  a.onclick=function(e){e.preventDefault();location.href='?lang='+l+location.hash}});
+$('tema').setAttribute('aria-label',T.tema);$('tema').title=T.tema;
+if(le('tema')==='light')document.body.classList.add('light');
+$('tema').onclick=function(){guarda('tema',document.body.classList.toggle('light')?'light':'dark')};
+
+/* potes */
+var padrao=[0,1,2,3,4].map(function(i){return T['c'+i]}),nomes=padrao.slice();
+try{var g=JSON.parse(le('potes-'+lang));if(Cheiro.nomesValidos(g))nomes=g}catch(e){}
+nomes.forEach(function(n,i){
+  var l=el('label',t('pote',{n:i+1})),c=el('input');c.maxLength=24;c.value=n;c.autocomplete='off';
+  c.oninput=function(){nomes[i]=Cheiro.limpaNome(c.value);mudouNomes()};
+  some($('nomes'),some(l,c))});
+function valido(){var v=Cheiro.nomesValidos(nomes);$('erroNomes').hidden=v;return v}
+function mudouNomes(){if(valido())guarda('potes-'+lang,JSON.stringify(nomes));escolhido=-1;$('mensagem').hidden=true;pintaEscolhas();if(!jogando)telaInicio()}
+
+/* abas */
+function aba(q){['mandar','placar','dentro'].forEach(function(a){$('a-'+a).hidden=a!==q});
+  $('potes').hidden=q==='dentro'||(q==='placar'&&jogando);
+  document.querySelectorAll('[data-aba]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-aba')===q)})}
+document.querySelectorAll('[data-aba]').forEach(function(b){b.onclick=function(){aba(b.getAttribute('data-aba'))}});
+
+/* mandar */
+var escolhido=-1;
+function pintaEscolhas(){var x=$('escolhas');x.textContent='';var v=Cheiro.nomesValidos(nomes);
+  nomes.forEach(function(n,i){var b=botao(n||t('pote',{n:i+1}),'op',function(){escolhido=i;pintaEscolhas();mostraMsg()});
+    b.disabled=!v;b.setAttribute('aria-pressed',i===escolhido);x.appendChild(b)})}
+function mostraMsg(){
+  var base=/^https?:$/.test(location.protocol)?location.href:URL_PUBLICA;
+  $('msgTxt').textContent=t('msg',{link:Cheiro.montaLink(base,escolhido,nomes,lang)});
+  $('avisoCopia').textContent='';$('mensagem').hidden=false;$('share').hidden=!navigator.share}
+function copia(txt,aviso,okTxt){
+  function ruim(){aviso.textContent=T.copieMao}
+  if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(txt).then(function(){aviso.textContent=okTxt},ruim);
+  else ruim()}
+$('copiar').onclick=function(){copia($('msgTxt').textContent,$('avisoCopia'),T.copiado)};
+$('share').onclick=function(){navigator.share({text:$('msgTxt').textContent}).catch(function(){})};
+
+/* pergunta comum às duas telas */
+function pergunta(alvo,ns,pote,fim){
+  alvo.textContent='';
+  some(alvo,el('p',t('abra',{nome:ns[pote]}),'grande'),el('p',T.aproxime),el('h3',T.palpite));
+  var l=el('div',null,'linha');ns.forEach(function(n,i){l.appendChild(botao(n,'op',function(){fim(i)}))});alvo.appendChild(l)}
+function veredito(ns,pote,p){return pote===p?el('p',t('acertou',{nome:ns[pote]}),'ok'):el('p',t('errou',{nome:ns[pote],palpite:ns[p]}),'bad')}
+
+/* chegou uma ordem */
+function chegou(o){
+  $('chegou').hidden=false;$('tudo').hidden=true;var c=$('chegouCorpo');c.textContent='';
+  c.appendChild(botao(T.mostrar,'btn',function(){pergunta(c,o.nomes,o.pote,function(p){
+    c.textContent='';var r=o.pote===p?t('respCerto',{nome:o.nomes[p]}):t('respErrado',{nome:o.nomes[o.pote],palpite:o.nomes[p]});
+    var av=el('p');av.setAttribute('role','status');
+    some(c,veredito(o.nomes,o.pote,p),el('p',r,'msg'),some(el('div',null,'linha'),
+      botao(T.resposta,'btn',function(){copia(r,av,T.respostaCopiada)}),
+      botao(T.mandarOutra,'btn g',function(){location.href='?lang='+lang})),av,el('p',T.saude,'mut'))})}))}
+
+/* placar */
+var jogando=false;
+function telaInicio(){var r=$('rodada');r.textContent='';var b=botao(T.comecar,'btn',joga);b.disabled=!Cheiro.nomesValidos(nomes);r.appendChild(b)}
+function joga(){
+  jogando=true;$('potes').hidden=true;var s=Cheiro.sorteio(10),feitas=[],r=$('rodada'),ns=nomes.slice();
+  function vez(){var i=feitas.length;r.textContent='';
+    some(r,el('h3',t('rodada',{n:i+1})),el('p',T.chegouD),botao(T.mostrar,'btn',function(){
+      pergunta(r,ns,s[i],function(p){feitas.push({certo:s[i],palpite:p});r.textContent='';
+        some(r,el('h3',t('rodada',{n:i+1})),veredito(ns,s[i],p));
+        if(feitas.length<10)some(r,el('p',T.pausa,'mut'),botao(T.proxima,'btn',vez));
+        else r.appendChild(botao(T.verPlacar,'btn',fim))})}))}
+  function fim(){var p=Cheiro.placar(feitas),pc=100*p.chance;jogando=false;$('potes').hidden=false;r.textContent='';
+    some(r,el('p',t('res',{k:p.acertos}),'grande'),el('p',T['nivel_'+p.nivel]));
+    if(p.acertos>0)r.appendChild(el('p',t('chance',{k:p.acertos,p:pc<1?T.menos1:Math.round(pc)+'%'}),'mut'));
+    if(p.trocas.length){var u=el('ul');p.trocas.forEach(function(x){u.appendChild(el('li',t('troca',{certo:ns[x.certo],palpite:ns[x.palpite],n:x.vezes+'×'})))});some(r,el('h3',T.trocasT),u)}
+    some(r,el('p',T.estudo,'mut'),el('p',T.saude,'mut'),botao(T.denovo,'btn',joga))}
+  vez()}
+
+/* por dentro: usa sempre os cinco cheiros da simulação */
+var simC=0,simA=0,RUIDO=[12,45,95];
+function pintaSim(){
+  var a=$('simCheiros');a.textContent='';padrao.forEach(function(n,i){var b=botao(n,'op',function(){simC=i;$('sim').hidden=true;pintaSim()});b.setAttribute('aria-pressed',i===simC);a.appendChild(b)});
+  var r=$('simAr');r.textContent='';[0,1,2].forEach(function(i){var b=botao(T['ar'+i],'op',function(){simA=i;$('sim').hidden=true;pintaSim()});b.setAttribute('aria-pressed',i===simA);r.appendChild(b)})}
+$('cheirar').onclick=function(){
+  var id=Cheiro.IDS[simC],l=Cheiro.sentir(id,RUIDO[simA]),x=Cheiro.reconhecer(l),o=Cheiro.ordem(x.id),nome=function(i){return padrao[Cheiro.IDS.indexOf(i)]};
+  var b=$('barras');b.textContent='';b.setAttribute('aria-label',l.map(function(v,i){return t('sensor',{n:i+1,v:v})}).join('; '));
+  l.forEach(function(v,i){var s=el('span');s.style.height=Math.max(2,v)+'%';s.title=t('sensor',{n:i+1,v:v});b.appendChild(s)});
+  var m=$('sem');m.textContent='';x.lista.forEach(function(q,i){var d=el('div',null,'sem'+(i?'':' um')),f=el('i'),c=el('b');c.style.width=q.semelhanca+'%';f.appendChild(c);some(d,el('span',nome(q.id)),f,el('span',t('parecido',{v:q.semelhanca})));m.appendChild(d)});
+  $('ordem').textContent=o;$('bytes').textContent=t('p3d',{b:Cheiro.bytes(o)});
+  var k=$('colar');k.textContent='';Cheiro.IDS.forEach(function(i){k.appendChild(el('span',nome(i),'cap'+(i===x.id?' on':'')))});
+  $('solta').textContent=t('capsula',{nome:nome(x.id)});
+  $('juizo').textContent=x.id===id?T.certoSim:t('erradoSim',{nome:nome(id)});$('juizo').className=x.id===id?'ok':'bad';$('sim').hidden=false};
+
+valido();pintaEscolhas();telaInicio();pintaSim();
+var q=new URLSearchParams(location.search).get('ver');aba(q==='placar'||q==='dentro'?q:'mandar');
+if(/solte=/.test(location.hash)){var o=Cheiro.leLink(location.hash);if(o)chegou(o);else $('ruim').hidden=false}
+window.addEventListener('hashchange',function(){location.reload()});
+})();
+</script>
+</body>
+</html>
