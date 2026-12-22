@@ -10,7 +10,7 @@
 
 Scientists built a necklace that releases scents when it gets a command over the internet. It’s still a prototype, but you can try the idea at home today.
 
-Smell by message is a free browser game for families, friends, or classrooms. You pick a scent and send a message. Someone opens the right jar, and someone else closes their eyes and guesses the scent. The game counts correct guesses and shows whether chance alone is a likely explanation. All you need is five jars with food in them and a phone.
+Smell by message is a free browser game for families, friends, or classrooms. You pick a scent and send a message. Someone opens the right jar, and someone else closes their eyes and guesses the scent. The game counts how many you got right and compares that with what you’d get by guessing. All you need is five jars with food in them and a phone.
 
 ## 📖 User guide
 
@@ -65,7 +65,7 @@ The copy button works on `https` or `localhost`. On other addresses, the game as
 
 ### How it works under the hood
 
-- **Luck or a good nose** — With five jars, a random guess has a 1-in-5 chance of being right each round. The game uses the binomial distribution to calculate the odds. Random guesses get 5 or more right out of 10 about 3.3% of the time. When the odds are below 5%, the game says it’s unlikely to be luck alone.
+- **Luck or a good nose** — With five jars, a random guess has a 1-in-5 chance of being right each round. The game uses the binomial distribution to calculate the odds. Random guesses get 5 or more right out of 10 about 3.3% of the time. When the odds are below 5%, the game says that score is rare for someone who is just guessing.
 - **Simulation** — Eight virtual sensors use a made-up pattern for each scent, plus some random noise. The game picks the closest of the five patterns. In 20,000 simulated readings per level on December 22, 2026, it got 100% right in clean air, 87% with other scents present, and 49% with many scents mixed together. These results come from the simulation.
 
 ### Files
@@ -88,7 +88,7 @@ The copy button works on `https` or `localhost`. On other addresses, the game as
 
 | # | Step | Command or location | Who |
 |---|---|---|---|
-| 1 | Prepare matching sets of five jars in both homes | Kitchen | 🧠 |
+| 1 | Agree on the five scents; the jars stay at the home of the person smelling | Kitchen | 🧠 |
 | 2 | Pick a scent and generate the message | “Send a scent message” tab | 🧠 ⚙️ |
 | 3 | Send the message to the person who opens the jars | Messaging app | 🧠 |
 | 4 | Show which jar to open and record the guess | Link in the message | ⚙️ |

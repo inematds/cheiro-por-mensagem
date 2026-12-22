@@ -291,6 +291,7 @@
 .cm-fio{border-top:2px dashed var(--line);margin:20px 0 16px;text-align:center}.cm-fio span{display:inline-block;margin-top:6px;font-size:.88rem;color:var(--txt)}
 .cm-potes{display:flex;gap:8px;justify-content:flex-end}.cm-potes span{width:42px;height:50px;display:grid;place-items:center;border:2px solid var(--line);border-top-width:7px;border-radius:6px 6px 11px 11px;font:700 1rem "JetBrains Mono",monospace;color:var(--mut)}
 .scan .cm-potes .cm-abre{opacity:1}.scan .cm-potes .cm-abre.on{border-color:#FACC15;border-top-color:transparent;color:var(--txt);transform:translateY(-6px)}
+.cm-dica{display:none}@media(max-width:820px){.cm-dica{display:block;color:var(--mut);font-size:.9rem;margin:24px 0 0}}
 .cm-resp{margin:14px 0 0;font-weight:600}.cm-msg .cm-resp{text-align:right}
 .cm-bolas{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}.cm-bolas span{height:42px;display:grid;place-items:center;border-radius:10px;border:1px solid var(--line);font-weight:700;color:var(--mut)}.cm-bolas .c{background:#FACC15;color:#1a1206;border-color:#FACC15}
 .cm-comp p{display:grid;grid-template-columns:104px 1fr 60px;gap:8px;align-items:center;margin:8px 0;font-size:.88rem}.cm-comp i{display:block;height:10px;border-radius:9px;background:#FACC15}.cm-comp i.z{background:var(--mut)}.cm-comp em{font-style:normal}
@@ -317,18 +318,18 @@
 <span class="marcao"><span class="nm">Smell</span> <span class="esp">by Message</span></span><span class="vh">: </span>
 <span class="manchete"><span class="l">You send a text.</span> <span class="l">They open a jar.</span> <span class="l">They guess the scent.</span></span>
 </h1>
-<p class="lead">Scientists made a necklace that releases scents on command over the internet. You can’t buy it yet, but you can try the idea at home today with five kitchen jars, a phone, and someone who can play with their eyes closed. The game tells you which jar to open, counts the correct guesses, and shows whether your nose beat chance.</p>
+<p class="lead">Scientists made a necklace that releases scents on command over the internet. You can’t buy it yet, but you can try the idea at home today with five kitchen jars, a phone, and someone who can play with their eyes closed. The game tells you which jar to open, counts how many you got right and compares that with what you'd get by guessing.</p>
 </div>
 <figure class="f2"><img alt="Smell by Message banner with five glass jars and a phone" height="788" src="../assets/banner-en.jpg" width="1400"/></figure>
 <div class="h-bot">
 <div class="cta">
-<a class="btn" href="https://inematds.github.io/cheiro-por-mensagem/jogo/?lang=en">Play now</a>
+<a class="btn" href="https://inematds.github.io/cheiro-por-mensagem/jogo/?lang=en&amp;ver=placar">Play now</a>
 <a class="btn ghost" href="#passos">See how it works</a>
 </div>
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Play for free in your phone’s browser. No downloads or account needed.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>You’ll need five jars, food you already have, and one more person. To play long-distance, two more.</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>In 10 rounds, you’ll see whether your nose beat chance.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Over 10 rounds, you see how many you got right compared with someone who just guesses.</span></li>
 </ul>
 </div>
 <figure class="f1"><img alt="An open glass jar with steam rising from coffee beans, next to a phone with a message bubble" height="733" src="../assets/hero.jpg" width="1100"/></figure>
@@ -341,7 +342,7 @@
 <p class="frase"><strong>You want to try “sending” a smell over the internet without waiting for the scientists’ necklace to hit stores.</strong> This free game gives you three things:</p>
 <ul class="tres-j">
 <li>a request you send by message: you pick a smell and send the link to the person with the jars;</li>
-<li>a 10-round scorecard: it counts correct guesses and tells you whether you can rule out luck;</li>
+<li>the 10-round scorecard: counts how many you got right and shows the odds of getting that many by guessing;</li>
 <li>a simulation: it shows you step by step what an electronic nose does.</li>
 </ul>
 <p class="mut">The game uses no necklace or real sensors. The person who opens the jar takes the place of the necklace.</p>
@@ -377,8 +378,8 @@
 <p class="sub">One person sends the message, another opens the jar, and a third smells what's inside. The person doing the smelling never sees the screen.</p>
 <div class="passos">
 <article class="passo">
-<header><span class="n">1</span><h3>Both households set up the same five jars</h3></header>
-<div class="quem"><span class="tag">You</span><p>Agree on five kitchen scents, such as coffee, orange, cinnamon, chocolate, and garlic. You can change the names in the game.</p></div>
+<header><span class="n">1</span><h3>Keep all five jars at the home of the person doing the smelling</h3></header>
+<div class="quem"><span class="tag">You</span><p>Pick five kitchen smells with the person there. Try coffee, orange, cinnamon, chocolate, and garlic. If you're sending the message, you don't need jars. You can change the names in the game.</p></div>
 <p class="porque"><span>Why</span> The scent has to be there already. The necklace works the same way. You load the capsules ahead of time.</p>
 </article>
 <article class="passo">
@@ -426,15 +427,15 @@
 <div class="scan cm-placar" data-cena="10" data-ms="380"><div class="ctl"><span>Ten sample rounds</span><button data-btn="" type="button">Pause</button></div>
 <div class="cm-bolas"><span class="c" data-at="1">✓</span><span class="c" data-at="2">✓</span><span data-at="3">✗</span><span class="c" data-at="4">✓</span><span class="c" data-at="5">✓</span><span data-at="6">✗</span><span class="c" data-at="7">✓</span><span class="c" data-at="8">✓</span><span data-at="9">✗</span><span class="c" data-at="10">✓</span></div>
 <div class="cm-comp"><p><b>This example</b><i style="width:70%"></i><em>7 out of 10</em></p><p><b>Just guessing</b><i class="z" style="width:20%"></i><em>2 out of 10</em></p></div>
-<p class="cm-resp" data-at="10">Probably more than luck.</p>
+<p class="cm-resp" data-at="10">Rare if you're just guessing.</p>
 </div>
 <div class="jl-txt">
 <p class="num">Part 2</p>
 <h3>10-round scorecard</h3>
-<p class="bom">Find out if it was your nose or luck.</p>
+<p class="bom">See how your nose stacks up against guessing.</p>
 <p>The phone picks a jar at random. One person opens it, and the other names the scent. With five jars, random guesses get 2 out of 10 right on average. At the end, the game shows how likely you were to get your score by guessing and which scents you mixed up.</p>
 <p class="analogia"><b>Like in everyday life:</b> guessing one coin flip correctly won't impress anyone. Getting ten right in a row will.</p>
-<ul class="chips"><li>2 people</li><li>same home</li><li>5 or more right: probably more than luck</li></ul>
+<ul class="chips"><li>2 people</li><li>same home</li><li>5 or more right: rare by guessing</li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -454,11 +455,12 @@
 </div>
 </article>
 </div>
+<p class="cm-dica">Swipe the table sideways to see it all.</p>
 <div class="tabela-wrap">
 <table class="tabela">
 <thead><tr><th></th><th>Send a scent message</th><th>10-round scorecard</th><th>See how it works</th></tr></thead>
 <tbody>
-<tr><th>What it's for</th><td>play with someone far away</td><td>see if it was your nose or luck</td><td>understand the electronic nose</td></tr>
+<tr><th>What it's for</th><td>play with someone far away</td><td>compare your nose with guessing</td><td>understand the electronic nose</td></tr>
 <tr><th>How many people</th><td>three, in two homes</td><td>two, in the same place</td><td>one</td></tr>
 <tr><th>Do you need jars?</th><td>yes, at the home of the person who smells the scent</td><td>yes</td><td>no</td></tr>
 <tr><th>What you get</th><td>whether one scent was identified correctly</td><td>how many you got right, your odds by guessing, and which scents you mixed up</td><td>how the necklace works in three steps</td></tr>
@@ -498,7 +500,7 @@
 <div class="bloco">
 <h3>What your score shows</h3>
 <ul class="lista sim">
-<li><div><strong>Whether you can rule out luck</strong><span>for those ten rounds with those jars.</span></div></li>
+<li><div><strong>If it's rare to get this score by guessing</strong><span>for those ten rounds with those jars.</span></div></li>
 <li><div><strong>Which smells you mixed up</strong><span>and how often.</span></div></li>
 </ul>
 </div>
@@ -607,7 +609,7 @@
 <section class="fecho"><div class="wrap">
 <h2>What scent would you send first, and who would you send it to?</h2>
 <p>Smell by Message is free to play right in your browser at inema.club.</p>
-<div class="cta"><a class="btn" href="https://inematds.github.io/cheiro-por-mensagem/jogo/?lang=en">Play now</a></div>
+<div class="cta"><a class="btn" href="https://inematds.github.io/cheiro-por-mensagem/jogo/?lang=en&amp;ver=placar">Play now</a></div>
 <p class="tresv"><a href="https://github.com/inematds/cheiro-por-mensagem/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Build from scratch (playbook) (in Portuguese)</a><a href="https://github.com/inematds/cheiro-por-mensagem" target="_blank" rel="noopener">The kit on GitHub</a></p>
 </div></section>
 

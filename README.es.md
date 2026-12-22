@@ -12,7 +12,7 @@ Un equipo de científicos creó un collar que libera olores cuando recibe una in
 
 Olor por mensaje es un juego gratis que puedes jugar en el navegador con tu familia, tus amigos o tu clase. Tú eliges un olor y mandas la instrucción por mensaje. Alguien abre el frasco indicado y otra persona adivina el olor con los ojos cerrados.
 
-El juego cuenta los aciertos y te dice si es poco probable que hayan sido por pura suerte. Solo necesitas cinco frascos con comida y un celular.
+El juego cuenta los aciertos y los compara con los que obtendrías al responder al azar. Solo necesitas cinco frascos con comida y un celular.
 
 ## 📖 Guía de uso
 
@@ -67,7 +67,7 @@ El botón para copiar funciona en `https` o `localhost`. En otros casos, el jueg
 
 ### Cómo funciona por dentro
 
-- **Suerte u olfato:** con cinco frascos, tienes 1 posibilidad entre 5 de acertar al azar en cada ronda. El juego usa la distribución binomial para hacer la cuenta. Si respondes al azar, acertar 5 veces o más en 10 rondas ocurre el 3,3 % de las veces. Si la probabilidad es menor al 5 %, el juego dice «es poco probable que sea pura suerte».
+- **Suerte u olfato:** con cinco frascos, tienes 1 posibilidad entre 5 de acertar al azar en cada ronda. El juego usa la distribución binomial para hacer la cuenta. Si respondes al azar, acertar 5 veces o más en 10 rondas ocurre el 3,3 % de las veces. Si la probabilidad es menor al 5 %, el juego dice «poco común si respondes al azar».
 - **Simulación:** el juego simula 8 sensores. Cada olor tiene un patrón inventado y cada lectura incluye un error al azar. Para identificar el olor, el juego elige el más cercano de los cinco patrones. El 22/12/2026 se simularon 20.000 lecturas por nivel. Los aciertos fueron del 100 % con aire limpio, del 87 % con otros olores y del 49 % cuando los olores estaban muy mezclados. Estos números salieron de la simulación, sin usar una nariz electrónica.
 
 ### Archivos
@@ -90,7 +90,7 @@ Quién hace cada paso: 🧠 tú · ⚙️ el programa · 🤖 `claude -p` (este 
 
 | # | Paso | Comando o lugar | Quién |
 |---|---|---|---|
-| 1 | Preparar cinco frascos con los mismos alimentos en las dos casas | Cocina | 🧠 |
+| 1 | Acordar los cinco olores; los frascos están en casa de quien va a oler | Cocina | 🧠 |
 | 2 | Elegir el olor y generar el mensaje | Pestaña «Enviar una orden» | 🧠 ⚙️ |
 | 3 | Mandar el mensaje a quien abre los frascos | Aplicación de mensajería | 🧠 |
 | 4 | Mostrar qué frasco abrir y anotar qué olor cree haber reconocido la persona | El enlace recibido | ⚙️ |

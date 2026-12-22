@@ -11,7 +11,7 @@
 Cientistas criaram um colar que solta cheiro por ordem da internet. Ele ainda é um protótipo, mas a ideia dá para
 testar hoje em casa. O Cheiro por mensagem é um jogo grátis, no navegador, para família, amigos ou uma turma: você
 escolhe um cheiro e manda a ordem por mensagem, alguém abre o pote certo e outra pessoa, de olhos fechados, adivinha.
-O jogo conta os acertos e mostra se dá para descartar a sorte. Precisa de cinco potes com comida e um celular.
+O jogo conta os acertos e compara com o que daria só no chute. Precisa de cinco potes com comida e um celular.
 
 ## 📖 Guia de uso
 
@@ -70,7 +70,7 @@ O botão de copiar só funciona em `https` ou `localhost`; fora disso, o jogo pe
 
 ### Como funciona por dentro
 
-- **Sorte ou nariz:** com cinco potes, a chance por rodada é de 1 em 5. O jogo soma a binomial: 5 ou mais acertos em 10 só no chute acontece 3,3% das vezes. Abaixo de 5%, ele diz "difícil ser só sorte".
+- **Sorte ou nariz:** com cinco potes, a chance por rodada é de 1 em 5. O jogo soma a binomial: 5 ou mais acertos em 10 só no chute acontece 3,3% das vezes. Abaixo de 5%, ele diz "raro para quem só chuta".
 - **Simulação:** 8 sensores com um padrão inventado por cheiro, mais um erro sorteado. O reconhecimento é a menor distância até os cinco padrões. Em 20.000 leituras simuladas por nível (22/12/2026): ar limpo 100% certas, com outros cheiros 87%, muito misturado 49%. Esses números são da simulação, não de um nariz eletrônico.
 
 ### Arquivos
@@ -91,7 +91,7 @@ Quem faz: 🧠 você · ⚙️ o programa · 🤖 `claude -p` (não usado neste 
 
 | # | Passo | Comando ou lugar | Quem |
 |---|---|---|---|
-| 1 | Preparar os mesmos cinco potes nas duas casas | cozinha | 🧠 |
+| 1 | Combinar os cinco cheiros; os potes ficam na casa de quem vai cheirar | cozinha | 🧠 |
 | 2 | Escolher o cheiro e gerar a mensagem | aba "Mandar uma ordem" | 🧠 ⚙️ |
 | 3 | Mandar a mensagem para quem abre os potes | aplicativo de mensagem | 🧠 |
 | 4 | Mostrar qual pote abrir e registrar o palpite | o link recebido | ⚙️ |

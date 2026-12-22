@@ -291,6 +291,7 @@
 .cm-fio{border-top:2px dashed var(--line);margin:20px 0 16px;text-align:center}.cm-fio span{display:inline-block;margin-top:6px;font-size:.88rem;color:var(--txt)}
 .cm-potes{display:flex;gap:8px;justify-content:flex-end}.cm-potes span{width:42px;height:50px;display:grid;place-items:center;border:2px solid var(--line);border-top-width:7px;border-radius:6px 6px 11px 11px;font:700 1rem "JetBrains Mono",monospace;color:var(--mut)}
 .scan .cm-potes .cm-abre{opacity:1}.scan .cm-potes .cm-abre.on{border-color:#FACC15;border-top-color:transparent;color:var(--txt);transform:translateY(-6px)}
+.cm-dica{display:none}@media(max-width:820px){.cm-dica{display:block;color:var(--mut);font-size:.9rem;margin:24px 0 0}}
 .cm-resp{margin:14px 0 0;font-weight:600}.cm-msg .cm-resp{text-align:right}
 .cm-bolas{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}.cm-bolas span{height:42px;display:grid;place-items:center;border-radius:10px;border:1px solid var(--line);font-weight:700;color:var(--mut)}.cm-bolas .c{background:#FACC15;color:#1a1206;border-color:#FACC15}
 .cm-comp p{display:grid;grid-template-columns:104px 1fr 60px;gap:8px;align-items:center;margin:8px 0;font-size:.88rem}.cm-comp i{display:block;height:10px;border-radius:9px;background:#FACC15}.cm-comp i.z{background:var(--mut)}.cm-comp em{font-style:normal}
@@ -317,18 +318,18 @@
 <span class="marcao"><span class="nm">Olor</span> <span class="esp">por mensaje</span></span><span class="vh">: </span>
 <span class="manchete"><span class="l">Envías el mensaje.</span> <span class="l">Alguien abre el frasco.</span> <span class="l">La nariz adivina.</span></span>
 </h1>
-<p class="lead">Un equipo de científicos creó un collar que libera un olor cuando recibe una orden por internet. Todavía no está a la venta, pero puedes probar la idea hoy en casa. Solo necesitas cinco frascos de cocina, un celular y una persona con los ojos cerrados. El juego arma la orden, cuenta los aciertos y te muestra si fue tu nariz o la suerte.</p>
+<p class="lead">Un equipo de científicos creó un collar que libera un olor cuando recibe una orden por internet. Todavía no está a la venta, pero puedes probar la idea hoy en casa. Solo necesitas cinco frascos de cocina, un celular y una persona con los ojos cerrados. El juego arma la orden, cuenta los aciertos y los compara con los que obtendrías al responder al azar.</p>
 </div>
 <figure class="f2"><img alt="Banner de Olor por mensaje con cinco frascos de vidrio y un celular" height="788" src="../assets/banner-es.jpg" width="1400"/></figure>
 <div class="h-bot">
 <div class="cta">
-<a class="btn" href="https://inematds.github.io/cheiro-por-mensagem/jogo/?lang=es">Jugar ahora</a>
+<a class="btn" href="https://inematds.github.io/cheiro-por-mensagem/jogo/?lang=es&amp;ver=placar">Jugar ahora</a>
 <a class="btn ghost" href="#passos">Ver cómo funciona</a>
 </div>
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gratis, desde el navegador de tu celular. Sin instalar nada ni crear una cuenta.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Necesitas cinco frascos, comida que ya tengas en casa y una persona más. Para jugar a distancia, dos más.</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>En 10 rondas descubres si fue tu nariz o la suerte.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>En 10 rondas, comparas tus aciertos con los de alguien que responde al azar.</span></li>
 </ul>
 </div>
 <figure class="f1"><img alt="Frasco de vidrio abierto con granos de café que sueltan vapor, junto a un celular con una burbuja de mensaje" height="733" src="../assets/hero.jpg" width="1100"/></figure>
@@ -341,7 +342,7 @@
 <p class="frase"><strong>Quieres experimentar cómo se puede «enviar» un olor por internet, sin esperar a que el collar de los científicos salga a la venta.</strong> Este juego gratuito incluye tres cosas:</p>
 <ul class="tres-j">
 <li>la instrucción por mensaje: eliges un olor y le envías el enlace a quien tiene los frascos;</li>
-<li>el marcador de 10 rondas: cuenta los aciertos y te dice si puedes descartar la suerte;</li>
+<li>el marcador de 10 rondas: cuenta los aciertos y muestra qué tan probable es lograr ese resultado al responder al azar;</li>
 <li>la simulación: muestra paso a paso qué hace una nariz electrónica.</li>
 </ul>
 <p class="mut">El juego no usa el collar ni sensores reales. Quien abre el frasco hace el papel del collar.</p>
@@ -377,8 +378,8 @@
 <p class="sub">Hay tres roles: quien envía el enlace, quien abre el frasco y quien huele. Quien huele nunca ve la pantalla.</p>
 <div class="passos">
 <article class="passo">
-<header><span class="n">1</span><h3>En las dos casas preparan los mismos cinco frascos</h3></header>
-<div class="quem"><span class="tag">Tú</span><p>Ponte de acuerdo sobre cinco aromas de cocina. Pueden ser café, naranja, canela, chocolate y ajo. Puedes cambiar los nombres en el juego.</p></div>
+<header><span class="n">1</span><h3>Los cinco frascos se quedan en casa de quien va a oler</h3></header>
+<div class="quem"><span class="tag">Tú</span><p>Ponte de acuerdo con la persona que está allí para elegir cinco olores de cocina. Por ejemplo, café, naranja, canela, chocolate y ajo. Si tú envías el mensaje, no necesitas frascos. Puedes cambiar los nombres en el juego.</p></div>
 <p class="porque"><span>Por qué</span> El aroma tiene que estar ahí desde el principio. Con el collar pasa lo mismo: las cápsulas se cargan de antemano.</p>
 </article>
 <article class="passo">
@@ -426,15 +427,15 @@
 <div class="scan cm-placar" data-cena="10" data-ms="380"><div class="ctl"><span>Diez rondas de ejemplo</span><button data-btn="" type="button">Pausar</button></div>
 <div class="cm-bolas"><span class="c" data-at="1">✓</span><span class="c" data-at="2">✓</span><span data-at="3">✗</span><span class="c" data-at="4">✓</span><span class="c" data-at="5">✓</span><span data-at="6">✗</span><span class="c" data-at="7">✓</span><span class="c" data-at="8">✓</span><span data-at="9">✗</span><span class="c" data-at="10">✓</span></div>
 <div class="cm-comp"><p><b>Este ejemplo</b><i style="width:70%"></i><em>7 de 10</em></p><p><b>Al azar</b><i class="z" style="width:20%"></i><em>2 de 10</em></p></div>
-<p class="cm-resp" data-at="10">Es difícil que sea pura suerte.</p>
+<p class="cm-resp" data-at="10">Poco común si respondes al azar.</p>
 </div>
 <div class="jl-txt">
 <p class="num">Parte 2</p>
 <h3>Marcador de 10 rondas</h3>
-<p class="bom">Para saber si fue el olfato o la suerte.</p>
+<p class="bom">Para comparar tus aciertos usando el olfato con los que tendrías al responder al azar.</p>
 <p>El celular elige un frasco al azar. Una persona lo abre y la otra responde. Con cinco frascos, quien responde al azar acierta en promedio 2 de 10. Al final, el juego muestra qué probabilidad hay de lograr ese puntaje al azar y qué olores confundiste.</p>
 <p class="analogia"><b>Como en el día a día:</b> acertar cara o cruz una vez no impresiona a nadie. Acertar diez veces seguidas, sí.</p>
-<ul class="chips"><li>2 personas</li><li>misma casa</li><li>5 aciertos o más: difícil que sea suerte</li></ul>
+<ul class="chips"><li>2 personas</li><li>misma casa</li><li>5 aciertos o más: poco común si respondes al azar</li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -454,11 +455,12 @@
 </div>
 </article>
 </div>
+<p class="cm-dica">Desliza la tabla hacia un lado para verla completa.</p>
 <div class="tabela-wrap">
 <table class="tabela">
 <thead><tr><th></th><th>Enviar una orden</th><th>Marcador de 10 rondas</th><th>Ver por dentro</th></tr></thead>
 <tbody>
-<tr><th>Para qué</th><td>jugar con alguien que está lejos</td><td>distinguir el olfato de la suerte</td><td>entender la nariz electrónica</td></tr>
+<tr><th>Para qué</th><td>jugar con alguien que está lejos</td><td>comparar el olfato con responder al azar</td><td>entender la nariz electrónica</td></tr>
 <tr><th>Cuántas personas</th><td>tres, en dos casas</td><td>dos, en el mismo lugar</td><td>una</td></tr>
 <tr><th>Se necesitan frascos</th><td>sí, en casa de quien huele</td><td>sí</td><td>no</td></tr>
 <tr><th>Qué obtienes</th><td>el resultado con un olor</td><td>aciertos, probabilidad al azar y olores que confundiste</td><td>una idea de cómo funciona el collar en tres pasos</td></tr>
@@ -498,7 +500,7 @@
 <div class="bloco">
 <h3>Lo que muestra el puntaje</h3>
 <ul class="lista sim">
-<li><div><strong>Si se puede descartar la suerte</strong><span>en esas diez rondas, con esos frascos.</span></div></li>
+<li><div><strong>Si es poco común llegar a ese marcador al responder al azar</strong><span>en esas diez rondas, con esos frascos.</span></div></li>
 <li><div><strong>Qué olores confundiste</strong><span>y cuántas veces.</span></div></li>
 </ul>
 </div>
@@ -607,7 +609,7 @@
 <section class="fecho"><div class="wrap">
 <h2>¿Qué olor mandarías primero y a quién?</h2>
 <p>Olor por mensaje es gratis en inema.club, directo en internet.</p>
-<div class="cta"><a class="btn" href="https://inematds.github.io/cheiro-por-mensagem/jogo/?lang=es">Jugar ahora</a></div>
+<div class="cta"><a class="btn" href="https://inematds.github.io/cheiro-por-mensagem/jogo/?lang=es&amp;ver=placar">Jugar ahora</a></div>
 <p class="tresv"><a href="https://github.com/inematds/cheiro-por-mensagem/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso) (en portugués)</a><a href="https://github.com/inematds/cheiro-por-mensagem" target="_blank" rel="noopener">El kit en GitHub</a></p>
 </div></section>
 
