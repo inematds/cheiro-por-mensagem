@@ -32,7 +32,7 @@
  "palpite": "¿Qué respondió la persona?",
  "acertou": "¡Acertó! Era {nome}.",
  "errou": "Esta vez no acertó. Era {nome} y respondió {palpite}.",
- "resposta": "Copiar el resultado para quien lo envió",
+ "resposta": "Copiar el resultado para quien envió la orden",
  "respostaCopiada": "Resultado copiado. Pégalo en el chat con quien envió la orden.",
  "respCerto": "¡Llegó la orden y la nariz acertó! Era {nome}.",
  "respErrado": "La orden decía {nome}, pero la nariz dijo {palpite}.",

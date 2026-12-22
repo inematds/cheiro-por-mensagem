@@ -1,6 +1,6 @@
-# Smell by message
+# Smell by Message
 
-[![Smell by message: You send a message, someone opens a jar, and someone else guesses the scent](guia/assets/banner-en.jpg)](https://inematds.github.io/cheiro-por-mensagem/guia/en/)
+[![Smell by Message: You send a message, someone opens a jar, and someone else guesses the scent](guia/assets/banner-en.jpg)](https://inematds.github.io/cheiro-por-mensagem/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@
 
 Scientists built a necklace that releases scents when it gets a command over the internet. It’s still a prototype, but you can try the idea at home today.
 
-Smell by message is a free browser game for families, friends, or classrooms. You pick a scent and send a message. Someone opens the right jar, and someone else closes their eyes and guesses the scent. The game counts how many you got right and compares that with what you’d get by guessing. All you need is five jars with food in them and a phone.
+Smell by Message is a free browser game for families, friends, or classrooms. You pick a scent and send a message. Someone opens the right jar, and someone else closes their eyes and guesses the scent. The game counts how many you got right and compares that with what you’d get by guessing. All you need is five jars with food in them and a phone.
 
 ## 📖 User guide
 
@@ -92,7 +92,7 @@ The copy button works on `https` or `localhost`. On other addresses, the game as
 | 2 | Pick a scent and generate the message | “Send a scent message” tab | 🧠 ⚙️ |
 | 3 | Send the message to the person who opens the jars | Messaging app | 🧠 |
 | 4 | Show which jar to open and record the guess | Link in the message | ⚙️ |
-| 5 | Send the result back | “Copy the result for the sender” | 🧠 |
+| 5 | Send the result back | “Copy the result to send back” | 🧠 |
 | 6 | Track the results over 10 rounds | “10-round scorecard” tab | 🧠 ⚙️ |
 | 7 | Update the game text (maintenance) | `python3 ferramentas/monta_textos.py` | ⚙️ |
 | 8 | Run the tests (maintenance) | `node --test tests/*.test.js` | ⚙️ |

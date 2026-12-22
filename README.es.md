@@ -94,7 +94,7 @@ Quién hace cada paso: 🧠 tú · ⚙️ el programa · 🤖 `claude -p` (este 
 | 2 | Elegir el olor y generar el mensaje | Pestaña «Enviar una orden» | 🧠 ⚙️ |
 | 3 | Mandar el mensaje a quien abre los frascos | Aplicación de mensajería | 🧠 |
 | 4 | Mostrar qué frasco abrir y anotar qué olor cree haber reconocido la persona | El enlace recibido | ⚙️ |
-| 5 | Enviar el resultado de vuelta | «Copiar el resultado para quien lo envió» | 🧠 |
+| 5 | Enviar el resultado de vuelta | «Copiar el resultado para quien envió la orden» | 🧠 |
 | 6 | Medir los aciertos en 10 rondas | Pestaña «Marcador de 10 rondas» | 🧠 ⚙️ |
 | 7 | (Mantenimiento) Cambiar los textos | `python3 ferramentas/monta_textos.py` | ⚙️ |
 | 8 | (Mantenimiento) Ejecutar las pruebas | `node --test tests/*.test.js` | ⚙️ |
