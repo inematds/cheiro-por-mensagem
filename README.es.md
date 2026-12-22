@@ -91,7 +91,7 @@ Quién hace cada paso: 🧠 tú · ⚙️ el programa · 🤖 `claude -p` (este 
 | # | Paso | Comando o lugar | Quién |
 |---|---|---|---|
 | 1 | Preparar cinco frascos con los mismos alimentos en las dos casas | Cocina | 🧠 |
-| 2 | Elegir el olor y generar el mensaje | Pestaña «Enviar una instrucción» | 🧠 ⚙️ |
+| 2 | Elegir el olor y generar el mensaje | Pestaña «Enviar una orden» | 🧠 ⚙️ |
 | 3 | Mandar el mensaje a quien abre los frascos | Aplicación de mensajería | 🧠 |
 | 4 | Mostrar qué frasco abrir y anotar qué olor cree haber reconocido la persona | El enlace recibido | ⚙️ |
 | 5 | Enviar el resultado de vuelta | «Copiar el resultado para quien lo envió» | 🧠 |
