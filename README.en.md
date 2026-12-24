@@ -38,6 +38,24 @@ Use only food in the jars. Ask about allergies first. Keep cleaning products, me
 
 Researchers at The Ohio State University and Zhejiang Lab tested five food scents with a system called Scentronic. People identified a single scent correctly about 73% of the time and two scents together about 71% of the time. INEMA was not involved in the study. Both sources are in English. [University announcement, November 4, 2026](https://news.osu.edu/new-tech-passes-the-smell-test/) and [Science Advances article](https://www.science.org/doi/10.1126/sciadv.aee9266).
 
+## What’s in the kit
+
+This kit helps you play a game where you send a scent message using five jars of food and compare your score with what you'd expect from guessing. Here’s what you get:
+
+**The game**
+
+- **[Send a scent message](jogo/index.html)**: creates a message with a link for the person who opens the jars. The link carries only the instruction and the names of the jars. The scent stays in the jar.
+- **[Recipient screen](jogo/index.html)**: shows which jar to open, records the guess, and prepares a reply you can copy and send back.
+- **[10-round scorecard](jogo/index.html)**: picks jars at random, counts correct guesses, shows which scents you mixed up, and gives you the odds of getting your score or better just by guessing.
+- **[See how it works](jogo/index.html)**: shows you step by step what an electronic nose does, using made-up numbers to illustrate how it works. It uses no real sensors.
+
+**What's included**
+
+- **[Playbook (in Portuguese)](PLAYBOOK.md)**: walks you through building the game from scratch and includes a ready-to-use prompt you can paste into your AI assistant.
+- **[Game logic](jogo/cheiro.js)**: keeps the random jar selection, odds calculations, link handling, and simulation in a file separate from the interface so you can adapt the game.
+- **[Game text in three languages](ferramentas)**: stores the game's text in Portuguese, English, and Spanish. A Python script puts it all together after you make edits.
+- **[Automated tests](tests/cheiro.test.js)**: checks the link, random jar selection, odds calculations, scorecard, and language support. The tests require Node.js, which is free.
+
 ---
 
 ## Technical setup

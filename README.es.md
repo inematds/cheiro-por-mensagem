@@ -40,6 +40,24 @@ Para jugar, pon solo comida en los frascos y pregunta antes si alguien tiene ale
 
 La Universidad Estatal de Ohio y el Laboratorio de Zhejiang probaron cinco olores de comida con el sistema Scentronic. En el estudio hubo cerca de un 73 % de aciertos con un solo olor y un 71 % con dos olores juntos. El INEMA no participó en el estudio. Fuentes en inglés: [nota de la universidad, 04/11/2026](https://news.osu.edu/new-tech-passes-the-smell-test/) y [artículo en Science Advances](https://www.science.org/doi/10.1126/sciadv.aee9266).
 
+## Qué incluye el kit
+
+Este kit te ayuda a jugar a enviar olores por mensaje con cinco frascos con alimentos y a comparar tus aciertos con los que esperarías de alguien que responde al azar. Para eso, recibes lo siguiente:
+
+**El juego**
+
+- **[Enviar una orden](jogo/index.html)**: crea un mensaje con un enlace para quien abre los frascos. El enlace solo lleva la orden y los nombres de los frascos, nunca el olor.
+- **[Pantalla de quien recibe el enlace](jogo/index.html)**: muestra qué frasco abrir, registra la respuesta de quien huele y prepara un mensaje para que lo copies y se lo devuelvas a quien envió el enlace.
+- **[Marcador de 10 rondas](jogo/index.html)**: elige los frascos al azar, cuenta los aciertos, muestra qué olores confundiste y calcula la probabilidad de lograr ese puntaje o uno mayor al responder al azar.
+- **[Ver por dentro](jogo/index.html)**: simula una nariz electrónica paso a paso con números de ejemplo para explicar cómo funciona. No usa sensores reales.
+
+**Qué más incluye**
+
+- **[Playbook (en portugués)](PLAYBOOK.md)**: te enseña a construir el juego desde cero e incluye una instrucción lista para pegar en tu herramienta de IA.
+- **[Reglas del juego en código](jogo/cheiro.js)**: reúne la selección al azar, el cálculo de probabilidades, el enlace y la simulación en un archivo separado de la interfaz para que puedas adaptar el juego.
+- **[Textos en tres idiomas](ferramentas)**: guarda las frases del juego en portugués, inglés y español. Un programa en Python reúne todos los textos después de que los editas.
+- **[Pruebas automáticas](tests/cheiro.test.js)**: verifica el enlace, la selección al azar, el cálculo de probabilidades, el marcador y los idiomas. Para ejecutarlas necesitas Node, un programa gratuito.
+
 ---
 
 ## Instalación técnica

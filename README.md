@@ -42,6 +42,24 @@ de 73% de acerto com um cheiro e 71% com dois juntos. Fontes, em inglês:
 [nota da universidade, 04/11/2026](https://news.osu.edu/new-tech-passes-the-smell-test/) e
 [artigo na Science Advances](https://www.science.org/doi/10.1126/sciadv.aee9266). O INEMA não participou do estudo.
 
+## O que vem no kit
+
+Este kit serve para você brincar de mandar cheiro por mensagem com cinco potes de comida e comparar os acertos com o que se esperaria de alguém chutando. Para isso, você recebe:
+
+**O jogo**
+
+- **[Mandar uma ordem](jogo/index.html)**: cria uma mensagem com link para quem abre os potes. O link leva só a ordem e os nomes dos potes, nunca o cheiro.
+- **[Tela de quem recebe](jogo/index.html)**: mostra qual pote abrir, anota o palpite e prepara a resposta para você copiar e devolver a quem mandou.
+- **[Placar de 10 rodadas](jogo/index.html)**: sorteia os potes, conta os acertos, lista as trocas e mostra a chance de fazer esse placar ou mais só chutando.
+- **[Ver por dentro](jogo/index.html)**: simula um nariz eletrônico passo a passo, com números inventados para ensinar. Não usa sensor de verdade.
+
+**O que vem junto**
+
+- **[Playbook](PLAYBOOK.md)**: ensina a construir o jogo do zero e traz um pedido pronto para colar na sua IA.
+- **[Regras do jogo em código](jogo/cheiro.js)**: reúne o sorteio, a conta da sorte, o link e a simulação num arquivo separado da tela, para quem quer adaptar.
+- **[Textos em três idiomas](ferramentas)**: guarda as frases do jogo em português, inglês e espanhol. Um programa em Python junta tudo depois que você edita.
+- **[Testes automáticos](tests/cheiro.test.js)**: confere o link, o sorteio, a conta da sorte, o placar e os idiomas. Precisa do Node, um programa gratuito.
+
 ---
 
 ## Instalação técnica
