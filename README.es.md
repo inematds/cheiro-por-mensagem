@@ -40,6 +40,13 @@ Para jugar, pon solo comida en los frascos y pregunta antes si alguien tiene ale
 
 La Universidad Estatal de Ohio y el Laboratorio de Zhejiang probaron cinco olores de comida con el sistema Scentronic. En el estudio hubo cerca de un 73 % de aciertos con un solo olor y un 71 % con dos olores juntos. El INEMA no participó en el estudio. Fuentes en inglés: [nota de la universidad, 04/11/2026](https://news.osu.edu/new-tech-passes-the-smell-test/) y [artículo en Science Advances](https://www.science.org/doi/10.1126/sciadv.aee9266).
 
+## Cuánto cuesta
+
+La guía, el kit y el juego son gratis, sin cobro por uso. Solo gastas en los alimentos de los frascos y necesitas un celular con internet. La IA es opcional: solo sirve para adaptar el juego, usando el plan que ya tienes. Consulta el precio en el sitio oficial.
+
+- **🧠 IA:** Opcional. Lee el kit, arma un guion con los alimentos que tienes y cambia el juego si se lo pides. Gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** El juego funciona en el navegador: crea la orden, sortea los frascos, cuenta los aciertos y hace la simulación. No gasta IA.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a jugar a enviar olores por mensaje con cinco frascos con alimentos y a comparar tus aciertos con los que esperarías de alguien que responde al azar. Para eso, recibes lo siguiente:

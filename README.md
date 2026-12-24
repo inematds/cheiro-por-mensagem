@@ -42,6 +42,13 @@ de 73% de acerto com um cheiro e 71% com dois juntos. Fontes, em inglês:
 [nota da universidade, 04/11/2026](https://news.osu.edu/new-tech-passes-the-smell-test/) e
 [artigo na Science Advances](https://www.science.org/doi/10.1126/sciadv.aee9266). O INEMA não participou do estudo.
 
+## Quanto custa
+
+O guia, o kit e o jogo são grátis, sem cobrança por uso. Você só gasta com a comida dos potes e precisa de um celular com internet. A IA é opcional: só para adaptar o jogo, usando o plano que você já tem. Confira o preço no site oficial.
+
+- **🧠 IA:** Opcional. Lê o kit, monta um roteiro com as comidas que você tem e muda o jogo se você pedir. Gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O jogo roda no navegador: cria a ordem, sorteia os potes, conta os acertos e faz a simulação. Não gasta IA.
+
 ## O que vem no kit
 
 Este kit serve para você brincar de mandar cheiro por mensagem com cinco potes de comida e comparar os acertos com o que se esperaria de alguém chutando. Para isso, você recebe:

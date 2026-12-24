@@ -38,6 +38,13 @@ Use only food in the jars. Ask about allergies first. Keep cleaning products, me
 
 Researchers at The Ohio State University and Zhejiang Lab tested five food scents with a system called Scentronic. People identified a single scent correctly about 73% of the time and two scents together about 71% of the time. INEMA was not involved in the study. Both sources are in English. [University announcement, November 4, 2026](https://news.osu.edu/new-tech-passes-the-smell-test/) and [Science Advances article](https://www.science.org/doi/10.1126/sciadv.aee9266).
 
+## How much it costs
+
+The guide, the kit, and the game are free, with no usage fees. You only pay for the food in the jars, and you need a phone with internet access. AI is optional: it's only for adapting the game, using the plan you already have. Check the price on the official website.
+
+- **🧠 AI:** Optional. It reads the kit, puts together a plan with the foods you have, and changes the game if you ask. It uses your plan's limit.
+- **⚙️ Software, no AI:** The game runs in your browser: it creates the request, draws the jars at random, counts how many you got right, and runs the simulation. It doesn't use AI.
+
 ## What’s in the kit
 
 This kit helps you play a game where you send a scent message using five jars of food and compare your score with what you'd expect from guessing. Here’s what you get:
